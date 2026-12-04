@@ -613,58 +613,70 @@ export const ProjectsList: ProjectData[] = [
     imageUrl: "/images/projects/t2w/project-hero",
     tags: ["Design", "Code", "Web", "App", "B2B", "Branding"],
     title: "Trades2Work",
-    description: "A time-tracking and field workflow product for construction trades, pairing a mobile app with a presentation site.",
-    process: "I shaped the mobile app UI/UX, branding and presentation website together so the product and how it was introduced felt like one system, then handled HTML/CSS implementation for the web layouts.",
-    role: "UI/UX design for mobile app and web, branding, and HTML/CSS implementation.",
+    description: "A time-tracking and field workflow app for construction trades, built to adapt to client branding alongside a presentation site.",
+    process: "We built an internal app designed so its branding could adapt to different clients, while the web side existed purely to present the app. I created the logo and base brand system, shaped the app UI/UX and presentation site, and coded the web layouts in HTML and CSS.",
+    role: "Branding, UI/UX design for mobile app and web, and HTML/CSS development.",
     contribution: {
       items: [],
     },
     galleryContent: [
       {
         type: "text",
-        heading: "Product and presentation in parallel",
-        text: "Developing the app direction and presentation site side by side kept terminology, visual cues and product framing consistent from the landing experience into the mobile screens.",
-      },
-      {
-        type: "image",
-        src: "/images/projects/t2w/project-mockup1",
-        alt: "T2W Website / Mobile App",
-        figcaption: "Website / Mobile App",
-      },
-      {
-        type: "text",
-        heading: "Mobile workflows and web implementation",
-        text: "I focused the mobile screens on straightforward field and time-tracking actions while building responsive web layouts in HTML and CSS around the same identity.",
+        heading: "Fast field check-ins and time tracking",
+        text: "On a job site, workers need minimal steps to clock in, take a break, verify arrival with a photo and pick the job or task. I kept these actions direct and split clearly across time, reports and profile.",
       },
       {
         type: "image",
         src: "/images/projects/t2w/project-mockup2",
         alt: "T2W Mobile App Screens",
-        figcaption: "Mobile App Screens",
+      },
+      {
+        type: "carousel",
+        images: [
+          {src: "/images/projects/t2w/img-2", alt: "T2W Mobile App Screen"},
+          {src: "/images/projects/t2w/img-3", alt: "T2W Mobile App Screen"},
+          {src: "/images/projects/t2w/img-1", alt: "T2W Mobile App Screen"},
+        ],
+      },
+      {
+        type: "text",
+        heading: "Field reports, checklists and safety docs",
+        text: "For daily logs, site photos, inspections and reference manuals like OSHA guides, I structured forms and lists into clear steps and cards so field crews can log updates and find documents quickly.",
       },
       {
         type: "image",
         src: "/images/projects/t2w/project-mockup3",
         alt: "T2W Mobile App Screens",
-        figcaption: "Mobile App Screens",
       },
       {
         type: "image",
         src: "/images/projects/t2w/project-mockup4",
         alt: "T2W Mobile App Screens",
-        figcaption: "Mobile App Screens",
+      },
+      {
+        type: "text",
+        heading: "Logo, icons and adaptable branding",
+        text: "I designed the Trades2Work logo and base visual system, including custom icons and graphic elements, keeping the structure flexible so the app could be adapted to different client brands.",
       },
       {
         type: "image",
         src: "/images/projects/t2w/project-mockup5",
         alt: "T2W Graphic Design",
-        figcaption: "Graphic Design",
+      },
+      {
+        type: "image",
+        src: "/images/projects/t2w/project-mockup1",
+        alt: "T2W Website / Mobile App",
       },
       {
         type: "image",
         src: "/images/projects/t2w/project-mockup6",
         alt: "T2W Desktop Screen",
-        figcaption: "Desktop Screen",
+      },
+      {
+        type: "text",
+        heading: "A web site built to present the app",
+        text: "The web pages existed purely to introduce and showcase the app across desktop, tablet and mobile, built in HTML and CSS around the same visual system.",
       },
     ],
     additionalImages: [
